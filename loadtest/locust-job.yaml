@@ -1,0 +1,51 @@
+# Locust в режиме headless как Job внутри кластера: нагрузка идёт через
+# Ingress-контроллер, как у внешнего клиента, но без ограничений port-forward.
+# Параметры подставляет run-test.sh (USERS, SPAWN_RATE, DURATION, NAME).
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: locust-${NAME}
+  namespace: hl
+  labels:
+    app: locust
+spec:
+  backoffLimit: 0
+  ttlSecondsAfterFinished: 3600
+  template:
+    metadata:
+      labels:
+        app: locust
+    spec:
+      restartPolicy: Never
+      nodeSelector:
+        ingress-ready: "true"     # не делим CPU с подами сервиса на рабочих нодах
+      tolerations:
+        - key: node-role.kubernetes.io/control-plane
+          operator: Exists
+          effect: NoSchedule
+      containers:
+        - name: locust
+          image: locustio/locust:latest
+          imagePullPolicy: IfNotPresent
+          args:
+            - -f
+            - /mnt/locust/locustfile.py
+            - --headless
+            - --host=http://ingress-nginx-controller.ingress-nginx.svc.cluster.local
+            - --users=${USERS}
+            - --spawn-rate=${SPAWN_RATE}
+            - --run-time=${DURATION}
+            - --processes=4
+            - --only-summary
+            - --stop-timeout=5
+          resources:
+            requests:
+              cpu: "2"
+              memory: 512Mi
+          volumeMounts:
+            - name: locustfile
+              mountPath: /mnt/locust
+      volumes:
+        - name: locustfile
+          configMap:
+            name: locustfile

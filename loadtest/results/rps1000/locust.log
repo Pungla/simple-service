@@ -1,0 +1,40 @@
+[2026-12-21 17:59:15,518] locust-rps1000-xgtb9/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-21 17:59:15,535] locust-rps1000-xgtb9/INFO/locust.runners: locust-rps1000-xgtb9_a978f9cfa7084811a72a96643eec2271 (index 0) reported as ready. 1 workers connected.
+[2026-12-21 17:59:15,535] locust-rps1000-xgtb9/INFO/locust.runners: locust-rps1000-xgtb9_b5bbad4cdf3745c3b75d75a3d2282c91 (index 1) reported as ready. 2 workers connected.
+[2026-12-21 17:59:15,717] locust-rps1000-xgtb9/INFO/locust.runners: locust-rps1000-xgtb9_1acd82730fa94b638e20e433e6e31ef0 (index 2) reported as ready. 3 workers connected.
+[2026-12-21 17:59:15,717] locust-rps1000-xgtb9/INFO/locust.runners: locust-rps1000-xgtb9_3d3cdf93153f4840bfd1704a8e72e745 (index 3) reported as ready. 4 workers connected.
+[2026-12-21 17:59:16,536] locust-rps1000-xgtb9/INFO/locust.main: Run time limit set to 300 seconds
+[2026-12-21 17:59:16,537] locust-rps1000-xgtb9/INFO/locust.runners: Sending spawn jobs of 1000 users at 100.00 spawn rate to 4 ready workers
+[2026-12-21 17:59:25,608] locust-rps1000-xgtb9/INFO/locust.runners: All users spawned: {"Device": 1000} (1000 total users)
+[2026-12-21 18:04:29,640] locust-rps1000-xgtb9/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-21 18:04:29,640] locust-rps1000-xgtb9/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-21 18:04:29,641] locust-rps1000-xgtb9/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-21 18:04:29,641] locust-rps1000-xgtb9/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-21 18:04:29,641] locust-rps1000-xgtb9/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-21 18:04:29,709] locust-rps1000-xgtb9/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-21 18:04:29,709] locust-rps1000-xgtb9/INFO/locust.runners: Worker 'locust-rps1000-xgtb9_b5bbad4cdf3745c3b75d75a3d2282c91' (index 1) quit. 0 workers ready.
+[2026-12-21 18:04:29,713] locust-rps1000-xgtb9/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-21 18:04:29,713] locust-rps1000-xgtb9/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-21 18:04:29,714] locust-rps1000-xgtb9/INFO/locust.runners: Worker 'locust-rps1000-xgtb9_1acd82730fa94b638e20e433e6e31ef0' (index 2) quit. 0 workers ready.
+[2026-12-21 18:04:29,714] locust-rps1000-xgtb9/INFO/locust.runners: Worker 'locust-rps1000-xgtb9_3d3cdf93153f4840bfd1704a8e72e745' (index 3) quit. 0 workers ready.
+[2026-12-21 18:04:29,716] locust-rps1000-xgtb9/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-21 18:04:29,717] locust-rps1000-xgtb9/INFO/locust.runners: Worker 'locust-rps1000-xgtb9_a978f9cfa7084811a72a96643eec2271' (index 0) quit. 0 workers ready.
+[2026-12-21 18:04:29,717] locust-rps1000-xgtb9/INFO/locust.runners: The last worker quit, stopping test.
+[2026-12-21 18:04:30,641] locust-rps1000-xgtb9/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /analyze (summary)                                                         29732     0(0.00%) |     17       0      85     18 |   94.94        0.00
+GET      GET /analyze?device_id                                                         29628     0(0.00%) |     19       0     101     20 |   94.61        0.00
+POST     POST /ingest                                                                  236915     0(0.00%) |     17       0      85     18 |  756.49        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                    296275     0(0.00%) |     17       0     101     18 |  946.04        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      GET /analyze (summary)                                                                 18     22     24     26     30     33     38     42     61     80     85  29732
+GET      GET /analyze?device_id                                                                 20     24     26     27     31     35     39     43     66    100    100  29628
+POST     POST /ingest                                                                           18     22     24     26     29     33     37     40     56     79     85 236915
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             18     22     24     26     30     33     37     41     57     81    100 296275
+

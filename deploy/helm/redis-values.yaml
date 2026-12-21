@@ -1,0 +1,38 @@
+# bitnami/redis: один master без реплик — для учебного кластера этого достаточно.
+architecture: standalone
+
+# Bitnami больше не публикует бесплатно образы с номерами версий, только latest.
+# IfNotPresent — чтобы kubelet брал образ, заранее загруженный в ноды kind.
+image:
+  registry: docker.io
+  repository: bitnami/redis
+  tag: latest
+  pullPolicy: IfNotPresent
+
+auth:
+  enabled: true            # пароль генерируется чартом и кладётся в секрет "redis"
+
+master:
+  persistence:
+    enabled: false          # данные — только кеш и скользящие окна, их не жалко потерять
+  resources:
+    requests:
+      cpu: 100m
+      memory: 128Mi
+    limits:
+      cpu: "1"
+      memory: 256Mi
+
+# Политика вытеснения: при достижении maxmemory удаляются давно не
+# использованные ключи (LRU) среди всех ключей. У окон и результатов
+# есть TTL, но allkeys-lru надёжнее volatile-lru: память не кончится,
+# даже если какой-то ключ останется без TTL.
+commonConfiguration: |-
+  maxmemory 128mb
+  maxmemory-policy allkeys-lru
+  maxmemory-samples 10
+  appendonly no
+  save ""
+
+metrics:
+  enabled: false

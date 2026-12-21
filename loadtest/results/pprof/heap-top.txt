@@ -1,0 +1,15 @@
+File: simple-service
+Build ID: fecc0604db2e0d1470ba59c48daf9c2d6715c6c7
+Type: inuse_space
+Time: 2026-12-21 20:31:27 MSK
+Showing nodes accounting for 6065.52kB, 100% of 6065.52kB total
+Showing top 8 nodes out of 23
+      flat  flat%   sum%        cum   cum%
+    2149kB 35.43% 35.43%     2149kB 35.43%  bufio.NewReaderSize (inline)
+ 1671.33kB 27.55% 62.98%  1671.33kB 27.55%  bufio.NewWriterSize
+ 1184.27kB 19.52% 82.51%  1184.27kB 19.52%  runtime/pprof.StartCPUProfile
+  548.84kB  9.05% 91.56%   548.84kB  9.05%  simple-service/internal/pipeline.New
+  512.08kB  8.44%   100%   512.08kB  8.44%  github.com/redis/go-redis/v9.newConnPool
+         0     0%   100%      514kB  8.47%  bufio.NewReader
+         0     0%   100%   512.08kB  8.44%  github.com/redis/go-redis/v9.(*baseClient).buildPipelinePool
+         0     0%   100%   512.08kB  8.44%  github.com/redis/go-redis/v9.NewClient

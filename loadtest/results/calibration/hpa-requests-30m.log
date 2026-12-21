@@ -1,0 +1,104 @@
+=== 20:20:50
+simple-service   Deployment/simple-service   cpu: 3%/70%   2     5     2     17m
+simple-service-6856c9dc5c-92tcp   1m    2Mi   
+simple-service-6856c9dc5c-xrgb2   3m    2Mi   
+=== 20:21:07
+simple-service   Deployment/simple-service   cpu: 3%/70%   2     5     2     17m
+simple-service-6856c9dc5c-92tcp   1m    2Mi   
+simple-service-6856c9dc5c-xrgb2   1m    3Mi   
+=== 20:21:22
+simple-service   Deployment/simple-service   cpu: 18%/70%   2     5     2     17m
+simple-service-6856c9dc5c-92tcp   2m    8Mi    
+simple-service-6856c9dc5c-xrgb2   9m    11Mi   
+=== 20:21:39
+simple-service   Deployment/simple-service   cpu: 113%/70%   2     5     2     18m
+simple-service-6856c9dc5c-92tcp   33m   16Mi   
+simple-service-6856c9dc5c-xrgb2   35m   14Mi   
+=== 20:21:54
+simple-service   Deployment/simple-service   cpu: 111%/70%   2     5     4     18m
+simple-service-6856c9dc5c-92tcp   32m   17Mi   
+simple-service-6856c9dc5c-vh5jt   22m   11Mi   
+simple-service-6856c9dc5c-xrgb2   35m   14Mi   
+=== 20:22:11
+simple-service   Deployment/simple-service   cpu: 104%/70%   2     5     4     18m
+simple-service-6856c9dc5c-92tcp   28m   18Mi   
+simple-service-6856c9dc5c-ct5pt   31m   12Mi   
+simple-service-6856c9dc5c-vh5jt   32m   11Mi   
+simple-service-6856c9dc5c-xrgb2   33m   17Mi   
+=== 20:22:26
+simple-service   Deployment/simple-service   cpu: 80%/70%   2     5     5     19m
+simple-service-6856c9dc5c-92tcp   29m   21Mi   
+simple-service-6856c9dc5c-ct5pt   22m   12Mi   
+simple-service-6856c9dc5c-l6cc4   19m   10Mi   
+simple-service-6856c9dc5c-vh5jt   24m   11Mi   
+simple-service-6856c9dc5c-xrgb2   26m   16Mi   
+=== 20:22:43
+simple-service   Deployment/simple-service   cpu: 90%/70%   2     5     5     19m
+simple-service-6856c9dc5c-92tcp   28m   15Mi   
+simple-service-6856c9dc5c-ct5pt   27m   13Mi   
+simple-service-6856c9dc5c-l6cc4   29m   13Mi   
+simple-service-6856c9dc5c-vh5jt   28m   12Mi   
+simple-service-6856c9dc5c-xrgb2   23m   15Mi   
+=== 20:22:58
+simple-service   Deployment/simple-service   cpu: 91%/70%   2     5     5     19m
+simple-service-6856c9dc5c-92tcp   28m   17Mi   
+simple-service-6856c9dc5c-ct5pt   27m   12Mi   
+simple-service-6856c9dc5c-l6cc4   28m   13Mi   
+simple-service-6856c9dc5c-vh5jt   27m   13Mi   
+simple-service-6856c9dc5c-xrgb2   27m   14Mi   
+=== 20:23:15
+simple-service   Deployment/simple-service   cpu: 94%/70%   2     5     5     19m
+simple-service-6856c9dc5c-92tcp   27m   17Mi   
+simple-service-6856c9dc5c-ct5pt   29m   13Mi   
+simple-service-6856c9dc5c-l6cc4   27m   12Mi   
+simple-service-6856c9dc5c-vh5jt   29m   13Mi   
+simple-service-6856c9dc5c-xrgb2   29m   14Mi   
+=== 20:23:30
+simple-service   Deployment/simple-service   cpu: 86%/70%   2     5     5     20m
+simple-service-6856c9dc5c-92tcp   28m   17Mi   
+simple-service-6856c9dc5c-ct5pt   25m   14Mi   
+simple-service-6856c9dc5c-l6cc4   26m   12Mi   
+simple-service-6856c9dc5c-vh5jt   25m   13Mi   
+simple-service-6856c9dc5c-xrgb2   26m   15Mi   
+=== 20:23:47
+simple-service   Deployment/simple-service   cpu: 94%/70%   2     5     5     20m
+simple-service-6856c9dc5c-92tcp   28m   15Mi   
+simple-service-6856c9dc5c-ct5pt   28m   12Mi   
+simple-service-6856c9dc5c-l6cc4   30m   11Mi   
+simple-service-6856c9dc5c-vh5jt   29m   13Mi   
+simple-service-6856c9dc5c-xrgb2   26m   15Mi   
+=== 20:24:02
+simple-service   Deployment/simple-service   cpu: 88%/70%   2     5     5     20m
+simple-service-6856c9dc5c-92tcp   27m   15Mi   
+simple-service-6856c9dc5c-ct5pt   25m   13Mi   
+simple-service-6856c9dc5c-l6cc4   25m   10Mi   
+simple-service-6856c9dc5c-vh5jt   29m   13Mi   
+simple-service-6856c9dc5c-xrgb2   26m   15Mi   
+=== 20:24:17
+simple-service   Deployment/simple-service   cpu: 87%/70%   2     5     5     20m
+simple-service-6856c9dc5c-92tcp   27m   16Mi   
+simple-service-6856c9dc5c-ct5pt   26m   12Mi   
+simple-service-6856c9dc5c-l6cc4   27m   11Mi   
+simple-service-6856c9dc5c-vh5jt   25m   13Mi   
+simple-service-6856c9dc5c-xrgb2   26m   15Mi   
+=== 20:24:34
+simple-service   Deployment/simple-service   cpu: 84%/70%   2     5     5     21m
+simple-service-6856c9dc5c-92tcp   24m   17Mi   
+simple-service-6856c9dc5c-ct5pt   24m   13Mi   
+simple-service-6856c9dc5c-l6cc4   27m   11Mi   
+simple-service-6856c9dc5c-vh5jt   26m   12Mi   
+simple-service-6856c9dc5c-xrgb2   25m   14Mi   
+=== 20:24:49
+simple-service   Deployment/simple-service   cpu: 90%/70%   2     5     5     21m
+simple-service-6856c9dc5c-92tcp   29m   16Mi   
+simple-service-6856c9dc5c-ct5pt   24m   13Mi   
+simple-service-6856c9dc5c-l6cc4   27m   13Mi   
+simple-service-6856c9dc5c-vh5jt   30m   12Mi   
+simple-service-6856c9dc5c-xrgb2   25m   14Mi   
+=== 20:25:06
+simple-service   Deployment/simple-service   cpu: 90%/70%   2     5     5     21m
+simple-service-6856c9dc5c-92tcp   30m   17Mi   
+simple-service-6856c9dc5c-ct5pt   29m   14Mi   
+simple-service-6856c9dc5c-l6cc4   26m   12Mi   
+simple-service-6856c9dc5c-vh5jt   24m   13Mi   
+simple-service-6856c9dc5c-xrgb2   27m   15Mi   

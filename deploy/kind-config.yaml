@@ -1,0 +1,22 @@
+# Кластер kind: одна control-plane нода и две рабочие.
+# Порты 80/443 ingress-контроллера проброшены на 8088/8443 хоста.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: hl-service
+nodes:
+  - role: control-plane
+    kubeadmConfigPatches:
+      - |
+        kind: InitConfiguration
+        nodeRegistration:
+          kubeletExtraArgs:
+            node-labels: "ingress-ready=true"
+    extraPortMappings:
+      - containerPort: 80
+        hostPort: 8088
+        protocol: TCP
+      - containerPort: 443
+        hostPort: 8443
+        protocol: TCP
+  - role: worker
+  - role: worker

@@ -1,0 +1,62 @@
+# prometheus-community/prometheus
+server:
+  global:
+    scrape_interval: 10s
+    evaluation_interval: 10s
+  persistentVolume:
+    enabled: false
+  retention: 2d
+  resources:
+    requests:
+      cpu: 200m
+      memory: 512Mi
+
+alertmanager:
+  enabled: true
+  persistence:
+    enabled: false
+  config:
+    global: {}
+    route:
+      receiver: default
+      group_by: ["alertname"]
+      group_wait: 10s
+      group_interval: 1m
+      repeat_interval: 1h
+    receivers:
+      - name: default   # для демонстрации алерты смотрим в веб-интерфейсе Alertmanager
+
+prometheus-pushgateway:
+  enabled: false
+prometheus-node-exporter:
+  enabled: false
+kube-state-metrics:
+  enabled: true        # нужен для графиков числа реплик и состояния HPA
+
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: simple-service
+        rules:
+          - alert: HighAnomalyRate
+            expr: sum(increase(anomalies_total[1m])) > 5
+            for: 1m
+            labels:
+              severity: warning
+            annotations:
+              summary: "Больше 5 аномалий в минуту"
+              description: "За последнюю минуту найдено {{ $value | printf \"%.0f\" }} аномалий (|z| > 2)."
+          - alert: HighLatencyP95
+            expr: histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket{handler="ingest"}[1m]))) > 0.05
+            for: 2m
+            labels:
+              severity: warning
+            annotations:
+              summary: "p95 задержки /ingest больше 50 мс"
+          - alert: ProcessingQueueGrowing
+            expr: sum(processing_queue_depth) > 1000
+            for: 1m
+            labels:
+              severity: critical
+            annotations:
+              summary: "Воркеры не успевают обрабатывать события"

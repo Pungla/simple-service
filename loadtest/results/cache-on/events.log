@@ -1,0 +1,52 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                   MESSAGE
+132m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-768b559b59 from 0 to 1
+132m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7fc5b9cf9c from 2 to 1
+132m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-768b559b59 from 1 to 2
+132m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7fc5b9cf9c from 1 to 0
+130m        Normal    Sync                           ingress/simple-service                   Scheduled for sync
+118m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-6856c9dc5c from 0 to 1
+118m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-6856c9dc5c from 1 to 2
+118m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-768b559b59 from 2 to 1
+118m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-768b559b59 from 1 to 0
+117m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-6856c9dc5c from 2 to 4
+117m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-6856c9dc5c from 4 to 5
+113m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7c49948c76 from 0 to 1
+113m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-6856c9dc5c from 5 to 2
+113m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-6856c9dc5c from 2 to 1
+113m        Warning   FailedGetResourceMetric        horizontalpodautoscaler/simple-service   failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+113m        Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/simple-service   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+111m        Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 2; reason: Current number of replicas below Spec.MinReplicas
+111m        Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7c49948c76 from 1 to 2
+99m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7c49948c76 from 3 to 4
+88m         Normal    ScalingReplicaSet              deployment/simple-service                (combined from similar events): Scaled up replica set simple-service-7c49948c76 from 3 to 4
+85m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7c49948c76 from 4 to 5
+81m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7c49948c76 from 3 to 2
+81m         Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 2; reason: All metrics below target
+79m         Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 3; reason: cpu resource utilization (percentage of request) above target
+79m         Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 4; reason: cpu resource utilization (percentage of request) above target
+78m         Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 5; reason: cpu resource utilization (percentage of request) above target
+72m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7c49948c76 from 5 to 4
+72m         Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 4; reason: All metrics below target
+71m         Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 3; reason: All metrics below target
+71m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7c49948c76 from 4 to 3
+13m         Normal    Sync                           ingress/simple-service                   Scheduled for sync
+13m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7889954d6d from 0 to 1
+13m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7c49948c76 from 3 to 2
+13m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7889954d6d from 1 to 2
+13m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7c49948c76 from 2 to 1
+13m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7c49948c76 from 1 to 0
+12m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/simple-service   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+12m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/simple-service   failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+12m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7889954d6d from 3 to 2
+10m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7889954d6d from 2 to 3
+10m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7889954d6d from 3 to 4
+8m18s       Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 5; reason: cpu resource utilization (percentage of request) above target
+8m18s       Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7889954d6d from 4 to 5
+8m3s        Warning   FailedGetResourceMetric        horizontalpodautoscaler/simple-service   failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+8m3s        Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/simple-service   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+6m16s       Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 4; reason: All metrics below target
+5m15s       Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 3; reason: All metrics below target
+4m13s       Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 2; reason: All metrics below target
+2m25s       Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 3; reason: cpu resource utilization (percentage of request) above target
+69s         Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 4; reason: cpu resource utilization (percentage of request) above target
+69s         Normal    ScalingReplicaSet              deployment/simple-service                (combined from similar events): Scaled up replica set simple-service-6c7d46bf5 from 3 to 4

@@ -1,0 +1,11 @@
+# при обновлении нод в кластере всегда остаётся хотя бы одна реплика
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: simple-service
+  namespace: hl
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: simple-service

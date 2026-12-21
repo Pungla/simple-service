@@ -1,0 +1,25 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                   MESSAGE
+30m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7fc5b9cf9c from 0 to 2
+30m         Normal    Sync                           ingress/simple-service                   Scheduled for sync
+27m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-768b559b59 from 0 to 1
+27m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7fc5b9cf9c from 2 to 1
+27m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-768b559b59 from 1 to 2
+27m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-7fc5b9cf9c from 1 to 0
+25m         Normal    Sync                           ingress/simple-service                   Scheduled for sync
+14m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-6856c9dc5c from 0 to 1
+14m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-768b559b59 from 2 to 1
+14m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-6856c9dc5c from 1 to 2
+14m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-768b559b59 from 1 to 0
+12m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-6856c9dc5c from 2 to 4
+12m         Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-6856c9dc5c from 4 to 5
+12m         Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 5; reason: cpu resource utilization (percentage of request) above target
+8m49s       Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-6856c9dc5c from 5 to 2
+8m49s       Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7c49948c76 from 0 to 1
+8m48s       Normal    ScalingReplicaSet              deployment/simple-service                Scaled down replica set simple-service-6856c9dc5c from 2 to 1
+8m46s       Warning   FailedGetResourceMetric        horizontalpodautoscaler/simple-service   failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+8m46s       Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/simple-service   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+6m25s       Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 2; reason: Current number of replicas below Spec.MinReplicas
+6m25s       Normal    ScalingReplicaSet              deployment/simple-service                Scaled up replica set simple-service-7c49948c76 from 1 to 2
+4m36s       Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 3; reason: cpu resource utilization (percentage of request) above target
+3m48s       Normal    SuccessfulRescale              horizontalpodautoscaler/simple-service   New size: 4; reason: cpu resource utilization (percentage of request) above target
+3m48s       Normal    ScalingReplicaSet              deployment/simple-service                (combined from similar events): Scaled up replica set simple-service-7c49948c76 from 3 to 4

@@ -1,0 +1,30 @@
+File: simple-service
+Build ID: fecc0604db2e0d1470ba59c48daf9c2d6715c6c7
+Type: cpu
+Time: 2026-12-21 20:30:55 MSK
+Duration: 30s, Total samples = 790ms ( 2.63%)
+Showing nodes accounting for 700ms, 88.61% of 790ms total
+Showing top 22 nodes out of 195
+      flat  flat%   sum%        cum   cum%
+     450ms 56.96% 56.96%      450ms 56.96%  internal/runtime/syscall/linux.Syscall6
+      30ms  3.80% 60.76%       30ms  3.80%  runtime.futex
+      20ms  2.53% 63.29%       50ms  6.33%  encoding/json.(*encodeState).reflectValue
+      20ms  2.53% 65.82%       20ms  2.53%  indexbytebody
+      10ms  1.27% 67.09%       80ms 10.13%  bufio.(*Reader).fill
+      10ms  1.27% 68.35%       10ms  1.27%  bytes.(*Buffer).Write
+      10ms  1.27% 69.62%       10ms  1.27%  context.(*cancelCtx).propagateCancel
+      10ms  1.27% 70.89%       70ms  8.86%  encoding/json.Marshal
+      10ms  1.27% 72.15%      140ms 17.72%  github.com/redis/go-redis/v9.(*Script).EvalSha
+      10ms  1.27% 73.42%      130ms 16.46%  github.com/redis/go-redis/v9.cmdable.eval
+      10ms  1.27% 74.68%       40ms  5.06%  github.com/redis/go-redis/v9/internal/pool.(*deadlineReader).Read
+      10ms  1.27% 75.95%       10ms  1.27%  internal/abi.Name.ReadVarint
+      10ms  1.27% 77.22%       10ms  1.27%  internal/runtime/maps.(*Map).getWithoutKeySmallFastStr
+      10ms  1.27% 78.48%       10ms  1.27%  internal/runtime/maps.ctrlGroup.matchH2
+      10ms  1.27% 79.75%       10ms  1.27%  internal/strconv.dboxFtoa64
+      10ms  1.27% 81.01%       10ms  1.27%  internal/strconv.readFloat
+      10ms  1.27% 82.28%       60ms  7.59%  net.(*netFD).Read
+      10ms  1.27% 83.54%       10ms  1.27%  net/http.Header.sortedKeyValues
+      10ms  1.27% 84.81%       10ms  1.27%  reflect.TypeAssert[go.shape.interface { MarshalJSON  }]
+      10ms  1.27% 86.08%       10ms  1.27%  runtime.(*gcControllerState).releaseNextGCMarkWorker
+      10ms  1.27% 87.34%       10ms  1.27%  runtime.(*mheap).setSpans
+      10ms  1.27% 88.61%       10ms  1.27%  runtime.futexsleep

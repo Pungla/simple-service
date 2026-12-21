@@ -1,0 +1,33 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: simple-service
+  namespace: hl
+  annotations:
+    nginx.ingress.kubernetes.io/proxy-body-size: "1m"
+spec:
+  ingressClassName: nginx
+  rules:
+    - http:
+        paths:
+          - path: /analyze
+            pathType: Prefix
+            backend:
+              service:
+                name: simple-service
+                port:
+                  name: http
+          - path: /metrics
+            pathType: Exact
+            backend:
+              service:
+                name: simple-service
+                port:
+                  name: http
+          - path: /ingest
+            pathType: Exact
+            backend:
+              service:
+                name: simple-service
+                port:
+                  name: http

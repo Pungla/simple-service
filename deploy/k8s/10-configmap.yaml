@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: simple-service-config
+  namespace: hl
+data:
+  # аналитика
+  WINDOW_SIZE: "50"      # окно скользящего среднего и z-score, событий
+  Z_THRESHOLD: "2"       # аномалия, если |z| > 2 (отклонение больше 2σ)
+  MIN_SAMPLES: "10"      # пока в окне меньше 10 значений, аномалии не ищем
+  # обработка
+  WORKERS: "8"           # горутин-воркеров на под
+  QUEUE_SIZE: "10000"    # общий размер очередей (каналов) на под
+  # хранилище и кеш
+  REDIS_ADDR: "redis-master.hl.svc.cluster.local:6379"
+  REDIS_POOL_SIZE: "50"
+  KEY_TTL: "1h"          # окна и результаты неактивных устройств удаляются через час
+  CACHE_ENABLED: "true"
+  CACHE_TTL: "1s"        # локальный кеш ответов /analyze в каждом поде

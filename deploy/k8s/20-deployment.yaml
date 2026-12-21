@@ -1,0 +1,87 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: simple-service
+  namespace: hl
+  labels:
+    app: simple-service
+spec:
+  # replicas не задаём: числом реплик управляет HPA (minReplicas: 2).
+  # Если указать replicas здесь, каждый kubectl apply сбрасывал бы масштаб.
+  revisionHistoryLimit: 3
+  selector:
+    matchLabels:
+      app: simple-service
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  template:
+    metadata:
+      labels:
+        app: simple-service
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8080"
+        prometheus.io/path: "/metrics"
+    spec:
+      # разносим реплики по разным нодам, если получится
+      affinity:
+        podAntiAffinity:
+          preferredDuringSchedulingIgnoredDuringExecution:
+            - weight: 100
+              podAffinityTerm:
+                topologyKey: kubernetes.io/hostname
+                labelSelector:
+                  matchLabels:
+                    app: simple-service
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: simple-service
+          image: simple-service:1.1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8080
+            - name: pprof
+              containerPort: 6060
+          envFrom:
+            - configMapRef:
+                name: simple-service-config
+          env:
+            - name: REDIS_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: redis          # секрет создаёт Helm-чарт bitnami/redis
+                  key: redis-password
+            - name: GOMAXPROCS          # рантайм Go не видит лимит CPU контейнера сам
+              valueFrom:
+                resourceFieldRef:
+                  resource: limits.cpu
+          resources:
+            # requests подобраны по замеру: под под нагрузкой тратит 25–35m CPU.
+            # При 40m и цели HPA 70 % на 500 RPS получается около 4 реплик.
+            requests:
+              cpu: 40m
+              memory: 64Mi
+            limits:
+              cpu: "1"
+              memory: 256Mi
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 5
+            failureThreshold: 2
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 65532        # пользователь nonroot из distroless
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false

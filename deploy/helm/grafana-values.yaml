@@ -1,0 +1,47 @@
+# grafana/grafana
+adminUser: admin
+adminPassword: admin123    # учебный стенд; в реальном кластере — existingSecret
+
+persistence:
+  enabled: false
+
+# Просмотр дашбордов без входа (роль Viewer) — удобно для демонстрации
+grafana.ini:
+  auth.anonymous:
+    enabled: true
+    org_role: Viewer
+  users:
+    default_theme: light
+
+datasources:
+  datasources.yaml:
+    apiVersion: 1
+    datasources:
+      - name: Prometheus
+        uid: prometheus
+        type: prometheus
+        access: proxy
+        url: http://prometheus-server.monitoring.svc.cluster.local
+        isDefault: true
+        jsonData:
+          timeInterval: 10s
+
+dashboardProviders:
+  dashboardproviders.yaml:
+    apiVersion: 1
+    providers:
+      - name: simple-service
+        folder: Simple Service
+        type: file
+        disableDeletion: true
+        options:
+          path: /var/lib/grafana/dashboards/simple-service
+
+# ConfigMap с JSON дашбордов создаётся из deploy/grafana/dashboards (см. deploy.sh)
+dashboardsConfigMaps:
+  simple-service: grafana-dashboards-simple-service
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi

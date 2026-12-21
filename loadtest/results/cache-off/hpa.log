@@ -1,0 +1,66 @@
+=== 22:07:47
+simple-service   Deployment/simple-service   cpu: 2%/70%   2     5     2     124m
+simple-service-7889954d6d-2v9xt   1m    5Mi   
+simple-service-7889954d6d-dpsfw   1m    4Mi   
+=== 22:08:03
+simple-service   Deployment/simple-service   cpu: 2%/70%   2     5     2     124m
+simple-service-7889954d6d-2v9xt   1m    4Mi   
+simple-service-7889954d6d-dpsfw   1m    4Mi   
+=== 22:08:19
+simple-service   Deployment/simple-service   cpu: 2%/70%   2     5     2     124m
+simple-service-7889954d6d-2v9xt   31m   17Mi   
+simple-service-7889954d6d-dpsfw   25m   15Mi   
+=== 22:08:35
+simple-service   Deployment/simple-service   cpu: 70%/70%   2     5     2     125m
+simple-service-7889954d6d-2v9xt   35m   16Mi   
+simple-service-7889954d6d-dpsfw   34m   15Mi   
+=== 22:08:50
+simple-service   Deployment/simple-service   cpu: 86%/70%   2     5     2     125m
+simple-service-7889954d6d-2v9xt   35m   17Mi   
+simple-service-7889954d6d-dpsfw   32m   16Mi   
+=== 22:09:06
+simple-service   Deployment/simple-service   cpu: 83%/70%   2     5     3     125m
+simple-service-7889954d6d-2v9xt   35m   17Mi   
+simple-service-7889954d6d-dpsfw   33m   16Mi   
+simple-service-7889954d6d-rvrn2   32m   15Mi   
+=== 22:09:21
+simple-service   Deployment/simple-service   cpu: 83%/70%   2     5     3     125m
+simple-service-7889954d6d-2v9xt   32m   18Mi   
+simple-service-7889954d6d-dpsfw   30m   17Mi   
+simple-service-7889954d6d-rvrn2   29m   16Mi   
+=== 22:09:37
+simple-service   Deployment/simple-service   cpu: 75%/70%   2     5     4     126m
+simple-service-7889954d6d-2v9xt   30m   17Mi   
+simple-service-7889954d6d-62v4k   30m   10Mi   
+simple-service-7889954d6d-dpsfw   29m   19Mi   
+simple-service-7889954d6d-rvrn2   31m   16Mi   
+=== 22:09:53
+simple-service   Deployment/simple-service   cpu: 75%/70%   2     5     4     126m
+simple-service-7889954d6d-2v9xt   31m   16Mi   
+simple-service-7889954d6d-62v4k   32m   15Mi   
+simple-service-7889954d6d-dpsfw   29m   16Mi   
+simple-service-7889954d6d-rvrn2   29m   17Mi   
+=== 22:10:08
+simple-service   Deployment/simple-service   cpu: 75%/70%   2     5     4     126m
+simple-service-7889954d6d-2v9xt   30m   16Mi   
+simple-service-7889954d6d-62v4k   28m   12Mi   
+simple-service-7889954d6d-dpsfw   27m   16Mi   
+simple-service-7889954d6d-rvrn2   28m   15Mi   
+=== 22:10:24
+simple-service   Deployment/simple-service   cpu: 70%/70%   2     5     4     126m
+simple-service-7889954d6d-2v9xt   31m   16Mi   
+simple-service-7889954d6d-62v4k   29m   12Mi   
+simple-service-7889954d6d-dpsfw   29m   16Mi   
+simple-service-7889954d6d-rvrn2   30m   15Mi   
+=== 22:10:39
+simple-service   Deployment/simple-service   cpu: 74%/70%   2     5     4     127m
+simple-service-7889954d6d-2v9xt   30m   16Mi   
+simple-service-7889954d6d-62v4k   31m   12Mi   
+simple-service-7889954d6d-dpsfw   28m   14Mi   
+simple-service-7889954d6d-rvrn2   30m   15Mi   
+=== 22:10:55
+simple-service   Deployment/simple-service   cpu: 78%/70%   2     5     4     127m
+simple-service-7889954d6d-2v9xt   33m   17Mi   
+simple-service-7889954d6d-62v4k   33m   12Mi   
+simple-service-7889954d6d-dpsfw   29m   17Mi   
+simple-service-7889954d6d-rvrn2   30m   14Mi   

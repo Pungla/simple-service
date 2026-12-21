@@ -1,0 +1,128 @@
+=== 20:38:48
+simple-service   Deployment/simple-service   cpu: 2%/70%   2     5     2     35m
+simple-service-7c49948c76-6dmgm   1m    14Mi   
+simple-service-7c49948c76-vgkhw   1m    14Mi   
+=== 20:39:05
+simple-service   Deployment/simple-service   cpu: 2%/70%   2     5     2     35m
+simple-service-7c49948c76-6dmgm   1m    10Mi   
+simple-service-7c49948c76-vgkhw   1m    9Mi    
+=== 20:39:20
+simple-service   Deployment/simple-service   cpu: 85%/70%   2     5     2     35m
+simple-service-7c49948c76-6dmgm   40m   16Mi   
+simple-service-7c49948c76-vgkhw   28m   16Mi   
+=== 20:39:37
+simple-service   Deployment/simple-service   cpu: 141%/70%   2     5     3     36m
+simple-service-7c49948c76-6dmgm   59m   19Mi   
+simple-service-7c49948c76-ks5k8   36m   19Mi   
+simple-service-7c49948c76-vgkhw   54m   19Mi   
+=== 20:39:52
+simple-service   Deployment/simple-service   cpu: 128%/70%   2     5     4     36m
+simple-service-7c49948c76-6dmgm   48m   19Mi   
+simple-service-7c49948c76-ks5k8   60m   20Mi   
+simple-service-7c49948c76-vgkhw   46m   21Mi   
+simple-service-7c49948c76-z86hf   32m   11Mi   
+=== 20:40:09
+simple-service   Deployment/simple-service   cpu: 137%/70%   2     5     5     36m
+simple-service-7c49948c76-6dmgm   46m   19Mi   
+simple-service-7c49948c76-6fwmq   30m   10Mi   
+simple-service-7c49948c76-ks5k8   43m   20Mi   
+simple-service-7c49948c76-vgkhw   46m   21Mi   
+simple-service-7c49948c76-z86hf   85m   12Mi   
+=== 20:40:24
+simple-service   Deployment/simple-service   cpu: 101%/70%   2     5     5     36m
+simple-service-7c49948c76-6dmgm   39m   19Mi   
+simple-service-7c49948c76-6fwmq   41m   12Mi   
+simple-service-7c49948c76-ks5k8   39m   22Mi   
+simple-service-7c49948c76-vgkhw   39m   19Mi   
+simple-service-7c49948c76-z86hf   45m   17Mi   
+=== 20:40:41
+simple-service   Deployment/simple-service   cpu: 103%/70%   2     5     5     37m
+simple-service-7c49948c76-6dmgm   39m   19Mi   
+simple-service-7c49948c76-6fwmq   44m   13Mi   
+simple-service-7c49948c76-ks5k8   41m   21Mi   
+simple-service-7c49948c76-vgkhw   42m   18Mi   
+simple-service-7c49948c76-z86hf   41m   16Mi   
+=== 20:40:56
+simple-service   Deployment/simple-service   cpu: 108%/70%   2     5     5     37m
+simple-service-7c49948c76-6dmgm   40m   19Mi   
+simple-service-7c49948c76-6fwmq   40m   17Mi   
+simple-service-7c49948c76-ks5k8   40m   17Mi   
+simple-service-7c49948c76-vgkhw   43m   17Mi   
+simple-service-7c49948c76-z86hf   40m   14Mi   
+=== 20:41:13
+simple-service   Deployment/simple-service   cpu: 101%/70%   2     5     5     37m
+simple-service-7c49948c76-6dmgm   40m   18Mi   
+simple-service-7c49948c76-6fwmq   43m   14Mi   
+simple-service-7c49948c76-ks5k8   39m   16Mi   
+simple-service-7c49948c76-vgkhw   43m   18Mi   
+simple-service-7c49948c76-z86hf   45m   16Mi   
+=== 20:41:28
+simple-service   Deployment/simple-service   cpu: 105%/70%   2     5     5     38m
+simple-service-7c49948c76-6dmgm   43m   17Mi   
+simple-service-7c49948c76-6fwmq   39m   14Mi   
+simple-service-7c49948c76-ks5k8   41m   16Mi   
+simple-service-7c49948c76-vgkhw   38m   17Mi   
+simple-service-7c49948c76-z86hf   39m   15Mi   
+=== 20:41:45
+simple-service   Deployment/simple-service   cpu: 100%/70%   2     5     5     38m
+simple-service-7c49948c76-6dmgm   43m   17Mi   
+simple-service-7c49948c76-6fwmq   42m   14Mi   
+simple-service-7c49948c76-ks5k8   42m   15Mi   
+simple-service-7c49948c76-vgkhw   42m   18Mi   
+simple-service-7c49948c76-z86hf   42m   18Mi   
+=== 20:42:00
+simple-service   Deployment/simple-service   cpu: 98%/70%   2     5     5     38m
+simple-service-7c49948c76-6dmgm   41m   17Mi   
+simple-service-7c49948c76-6fwmq   36m   14Mi   
+simple-service-7c49948c76-ks5k8   42m   15Mi   
+simple-service-7c49948c76-vgkhw   37m   17Mi   
+simple-service-7c49948c76-z86hf   40m   16Mi   
+=== 20:42:17
+simple-service   Deployment/simple-service   cpu: 107%/70%   2     5     5     38m
+simple-service-7c49948c76-6dmgm   45m   18Mi   
+simple-service-7c49948c76-6fwmq   44m   14Mi   
+simple-service-7c49948c76-ks5k8   40m   16Mi   
+simple-service-7c49948c76-vgkhw   44m   18Mi   
+simple-service-7c49948c76-z86hf   42m   16Mi   
+=== 20:42:32
+simple-service   Deployment/simple-service   cpu: 97%/70%   2     5     5     39m
+simple-service-7c49948c76-6dmgm   38m   18Mi   
+simple-service-7c49948c76-6fwmq   40m   14Mi   
+simple-service-7c49948c76-ks5k8   37m   16Mi   
+simple-service-7c49948c76-vgkhw   38m   17Mi   
+simple-service-7c49948c76-z86hf   41m   15Mi   
+=== 20:42:48
+simple-service   Deployment/simple-service   cpu: 104%/70%   2     5     5     39m
+simple-service-7c49948c76-6dmgm   42m   18Mi   
+simple-service-7c49948c76-6fwmq   42m   14Mi   
+simple-service-7c49948c76-ks5k8   40m   17Mi   
+simple-service-7c49948c76-vgkhw   41m   17Mi   
+simple-service-7c49948c76-z86hf   44m   16Mi   
+=== 20:43:04
+simple-service   Deployment/simple-service   cpu: 98%/70%   2     5     5     39m
+simple-service-7c49948c76-6dmgm   41m   18Mi   
+simple-service-7c49948c76-6fwmq   38m   14Mi   
+simple-service-7c49948c76-ks5k8   38m   17Mi   
+simple-service-7c49948c76-vgkhw   39m   16Mi   
+simple-service-7c49948c76-z86hf   40m   15Mi   
+=== 20:43:20
+simple-service   Deployment/simple-service   cpu: 109%/70%   2     5     5     39m
+simple-service-7c49948c76-6dmgm   44m   20Mi   
+simple-service-7c49948c76-6fwmq   43m   14Mi   
+simple-service-7c49948c76-ks5k8   42m   16Mi   
+simple-service-7c49948c76-vgkhw   44m   18Mi   
+simple-service-7c49948c76-z86hf   45m   16Mi   
+=== 20:43:36
+simple-service   Deployment/simple-service   cpu: 103%/70%   2     5     5     40m
+simple-service-7c49948c76-6dmgm   45m   19Mi   
+simple-service-7c49948c76-6fwmq   41m   14Mi   
+simple-service-7c49948c76-ks5k8   42m   16Mi   
+simple-service-7c49948c76-vgkhw   38m   17Mi   
+simple-service-7c49948c76-z86hf   40m   15Mi   
+=== 20:43:52
+simple-service   Deployment/simple-service   cpu: 102%/70%   2     5     5     40m
+simple-service-7c49948c76-6dmgm   40m   18Mi   
+simple-service-7c49948c76-6fwmq   43m   14Mi   
+simple-service-7c49948c76-ks5k8   39m   17Mi   
+simple-service-7c49948c76-vgkhw   43m   18Mi   
+simple-service-7c49948c76-z86hf   40m   15Mi   
